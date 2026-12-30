@@ -1,483 +1,373 @@
-<!DOCTYPE html>
-<html>
-  <meta http-equiv="content-type" content="text/html;charset=utf-8" />
+<!doctype html>
+<html lang=en-us>
   <head>
-    <meta charset="utf-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <title>PhineasPhreak | pspk</title>
-    <!--<link rel="shortcut icon" href="assets/images/icons/kalilinux.png" type="image/x-icon" sizes="16x16 24x24 32x32 64x64"/>-->
-    <!--<link rel="shortcut icon" href="assets/images/icons/yell-icon.png" type="image/x-icon" sizes="16x16 24x24 32x32 64x64"/>-->
-    <link rel="shortcut icon" href="assets/images/icons/fixme_transparent.png" type="image/x-icon" sizes="16x16 24x24 32x32 64x64"/>
-    <meta name="description" content="The Internet Bug Bounty. Rewarding friendly hackers who contribute to a more secure internet.">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <link href='https://fonts.googleapis.com/css?family=Roboto:300,700' rel='stylesheet' type='text/css'>
-    <link rel="stylesheet" href="assets/css/normalize.css">
-    <link rel="stylesheet" href="assets/css/main.css">
+    <meta charset=utf-8>
+    <meta http-equiv=x-ua-compatible content="ie=edge">
+    <meta name=viewport content="width=device-width,initial-scale=1,shrink-to-fit=no">
+    <link rel=stylesheet href=incls/css/main.css>
+    <style>
+      img.lazyload {
+        display: none
+      }
+    </style>
+    <meta name=robots content="index, follow">
+    <meta name=googlebot content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+    <meta name=bingbot content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+    <title>PhineasPhreak | PSPK</title>
+    <meta name=description content="All documentations for PhineasPhreak">
+    <link rel=canonical href=index.html>
+    <meta property="og:locale" content>
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="PhineasPhreak">
+    <meta property="og:description" content="All documentations for PhineasPhreak">
+    <meta property="og:url" content="/">
+    <meta property="og:site_name" content="PhineasPhreak">
+    <meta name=twitter:card content="summary_large_image">
+    <meta name=twitter:site content>
+    <meta name=twitter:creator content>
+    <meta name=twitter:title content="PhineasPhreak">
+    <meta name=twitter:description content="All documentations for PhineasPhreak">
+    <meta name=twitter:card content="summary">
+    <meta name=twitter:image:alt content="PhineasPhreak">
+    <meta name=theme-color content="#fff">
+    <!-- Icon  -->
+    <link rel=icon type=image/png sizes=16x16 href=incls/images/favicon/favicon-300x300.png>
+    <!-- Import font "Kalam" from fonts.google -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Kalam:wght@300;400;700&display=swap" rel="stylesheet">
   </head>
-  <body>
-    <!--[if lt IE 8]>
-    <p class="browser-upgrade">
-      You are using an <strong>outdated</strong> browser. Please <a
-        href="http://browsehappy.com/">upgrade your browser</a> to improve
-      your experience.
-    </p>
-    <![endif]-->
-    <header class="header">
-      <div class="header__inner-wrapper clearfix">
-        <h1 class="logo">
-          <a href="index.html"><img src="assets/images/logo-small.png" /></a>
-        </h1>
-        <nav class="header__navigation">
-          <a href="#" class="header__mobile-navigation">
-          <span class="hamburger-icon">
-          <span></span>
-          <span></span>
-          <span></span>
+  <body class="home">
+    <div class="header-bar fixed-top"></div>
+    <header class="navbar fixed-top navbar-expand-md navbar-light">
+      <div class=container>
+        <input class="menu-btn order-0" type=checkbox id=menu-btn>
+        <label class="menu-icon d-md-none" for=menu-btn>
+          <span class=navicon></span>
+        </label>
+        <a class="navbar-brand order-1 order-md-0 me-auto" style="font-family:Kalam;" href="">PhineasPhreak</a>
+        <!-- Changing theme Dark or Light -->
+        <button id="mode" class="btn btn-link order-2 order-md-4" type="button" aria-label="Toggle mode">
+          <span class="toggle-dark">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentcolor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-moon"><path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z"></path>
+            </svg>
           </span>
-          Menu
-          </a>
-          <ul>
-            <li>
-              <a href="#how-it-works">
-              How it works
-              </a>
-            </li>
-            <li>
-              <a href="#the-panel">
-              Panel
-              </a>
-            </li>
-            <li>
-              <a href="#software">
-              Software
-              </a>
-            </li>
-            <li>
-              <a href="#bounty-sponsors">
-              IBB
-              </a>
-            </li>
-            <li>
-              <a href="#faq">
-              FAQ
-              </a>
-            </li>
-          </ul>
-        </nav>
-      </div>
-    </header>
-    <div class="content">
-      <article class="article article--hero" id="intro">
-        <div class="hero__content text-aligned-center">
-          <img src="assets/images/logo-big.svg" />
-          <h2>
-            A Bug Bounty Program<br />
-            <a target="_blank" href="https://opensource.org/">OpenSource</a> and <a target="_blank" href="https://opensource.org/licenses">Licenses</a>, Software
-          </h2>
-          <h3>
-            <!-- <a href="assets/html/about.html"> <font color="#c0392b"> <b>More Information</b></font></a> -->
-            <br />
-            <a href="assets/html/about.html"> <img src="assets/images/about-me.png"/></a>
-          </h3>
-          <!-- <a href="#how-it-works" class="hero__call-to-action">How it works</a> -->
-        </div>
-      </article>
-      <div class="container">
-        <article class="article" id="how-it-works">
-          <h3>How it works</h3>
-          <p align="justify">
-            We've selected some of the most important software that supports the internet
-            stack, and <b>we want you to hack it</b>. If the public is demonstrably safer as a
-            result of your contribution to internet security, we'd like to be the first to
-            recognize your work and say "thanks" by sending some cash to you or your
-            favorite non-profit.
-          </p>
-          <p align="justify">
-            For more details on how the Internet Bug Bounty operates, including guidelines
-            around how scope and bounty prices are determined, finances, panel member
-            requirements, etc., please see our <a href="assets/html/charter.html" title="Charter Internet Bug Bounty, information, software, IBB rewards and more."><b>charter</b></a>.
-          </p>
-          <p align="center">
-            <a target="_blank" href="assets/docs/reports/HackerOne.2021_Report.pdf"><font color="black">The 2021 Hacker Report</font></a>
-            &nbsp;|&nbsp;
-            <a target="_blank" href="https://bountyfactory.io/fr/mybugbounty.html">BountyFactory</a>
-            &nbsp;|&nbsp;
-            <a target="_blank" href="https://www.hackerone.com/product/overview">HackerOne - Overview</a>
-          </p>
-          <p align="center">
-            <a target="_blank" href="https://www.hackerone.com/resources/">Read the latest research from HackerOne and our partners.</a>
-          </p>
-          <dl class="faq-item">
-            <dt class="faq__question">
-              All Old Reports :
-            </dt>
-            <dd class="faq__answer">
-              <a target="_blank" href="assets/docs/reports/HackerOne.2020_Report.pdf"><font size="2" color="black">The 2020 Hacker Report</font></a>
-            </br>
-              <a target="_blank" href="assets/docs/reports/HackerOne.2019_Report.pdf"><font size="2" color="black">The 2019 Hacker Report</font></a>
-              <font size="2" >&nbsp;|&nbsp;</font>
-              <a target="_blank" href="assets/docs/reports/HackerOne.2018_Report.pdf"><font size="2" color="black">The 2018 Hacker Report</font></a>
-            </br>
-              <a target="_blank" href="assets/docs/reports/HackerOne.2017_Powered.Security.Report.pdf"><font size="2" color="black">The 2017 Hacker Report</font></a>
-              <font size="2" >&nbsp;|&nbsp;</font>
-              <a target="_blank" href="assets/docs/reports/HackerOne.2016_Bug.Bounty.Report.pdf"><font size="2" color="black">The 2016 Hacker Report</font></a>
-            </dd>
-          </dl>
-        </article>
-        <div class="separator"></div>
-        <article class="article" id="the-panel">
-          <h3>The Panel</h3>
-          <p align="justify">
-            The Internet Bug Bounty is managed by a panel of volunteers selected from the
-            security community. These security experts are responsible for defining the
-            rules of the program, allocating bounties to where additional security research
-            is needed most, and mediating any disagreements that might arise. The current panel
-            sites and menbers are :
-          </p>
-          <ul>
-            <li><a href="https://twitter.com/senorarroz">Alex Rice</a>, HackerOne</li>
-            <li><a href="https://twitter.com/scarybeasts">Chris Evans</a></li>
-            <li><a href="https://twitter.com/k8em0">Katie Moussouris</a></li>
-            <li><a href="https://twitter.com/zanelackey">Zane Lackey</a>, Signal Sciences</li>
-            <li>Jesse Burns, NCC Group</li>
-            <li><a href="https://twitter.com/libber">Collin Greene</a>, Facebook</li>
-            <li>Roman Porter, Microsoft</li>
-            <li><a href="https://nealpoole.com/">Neal Poole</a>, Facebook</li>
-            <li><a href="https://twitter.com/PeleusUhley">Peleus Uhley</a>, Adobe</li>
-            <li><a href="https://twitter.com/magoo">Ryan McGeehan</a></li>
-            <li><a href="https://twitter.com/sushihack">Adam Bacchus</a>, HackerOne</li>
-            <li><a href="https://twitter.com/nothingstrivial">Shawn Davenport</a>, GitHub</li>
-            <li><a href="https://twitter.com/reedloden">Reed Loden</a>, HackerOne</li>
-          </ul>
-          <p>
-            The Internet Bug Bounty would also like to thank members for
-            their contributions to the program :
-          </p>
-          <ul>
-            <li><a target="_blank" href="https://www.defcon.org/">The DEFCON</a></li>
-            <li><a target= "_blank" href="https://realworldctf.com/"> The Real World CTF</a></li>
-            <li><a target= "_blank" href="https://ctftime.org/"> CTF Time</a></li>
-            <li><a target="_blank" href="https://nuitduhack.com/fr">La Nuit Du Hack</a></li>
-          </ul>
-          <p>
-            <i>Panelists represent their own opinions and not their employers.</i>
-          </p>
-          <p align="center">
-            <a target="_blank" href="https://www.hackerone.com/contact">Contact HackerOne</a>
-            &nbsp;|&nbsp;
-            <a href="mailto:zdi@trendmicro.com">Contact ZDI</a>
-            &nbsp;|&nbsp;
-            <a target="_blank" href="https://www.offensive-security.com/contact-us/">Contact Offensive Security</a>
-          </p>
-        </article>
-        <div class="separator"></div>
-        <article class="article text-aligned-center" id="software">
-          <h3>The Projects & Bug Bounties</h3>
-          <div class="row row--20 clearfix">
-            <div class="col col--one-third">
-              <div class="project">
-                <a href="https://hackerone.com/internet" target="_blank">
-                <img src="assets/images/projects/the-internet-normal.png">
-                </a>
-                <a href="https://hackerone.com/internet">The Internet</a>
-              </div>
-            </div>
-            <div class="col col--one-third">
-              <div class="project">
-                <a href="https://hackerone.com/ibb-python" target="_blank">
-                <img src="assets/images/projects/python-normal.png">
-                </a>
-                <a href="https://hackerone.com/ibb-python">Python</a>
-              </div>
-            </div>
-            <div class="col col--one-third">
-              <div class="project">
-                <a href="https://hackerone.com/ruby" target="_blank">
-                <img src="assets/images/projects/ruby-normal.png">
-                </a>
-                <a href="https://hackerone.com/ruby">Ruby</a>
-              </div>
-            </div>
-            <div class="col col--one-third">
-              <div class="project">
-                <a href="https://hackerone.com/ibb-php" target="_blank">
-                <img src="assets/images/projects/php-normal.png">
-                </a>
-                <a href="https://hackerone.com/ibb-php">PHP</a>
-              </div>
-            </div>
-            <div class="col col--one-third">
-              <div class="project">
-                <a href="https://hackerone.com/django" target="_blank">
-                <img src="assets/images/projects/django-normal.png">
-                </a>
-                <a href="https://hackerone.com/django">Django</a>
-              </div>
-            </div>
-            <div class="col col--one-third">
-              <div class="project">
-                <a href="https://hackerone.com/rails" target="_blank">
-                <img src="assets/images/projects/ruby-on-rails-normal.png">
-                </a>
-                <a href="https://hackerone.com/rails">Ruby on Rails</a>
-              </div>
-            </div>
-            <div class="col col--one-third">
-              <div class="project">
-                <a href="https://hackerone.com/rubygems" target="_blank">
-                <img src="assets/images/projects/rubygems-normal.png">
-                </a>
-                <a href="https://hackerone.com/rubygems">RubyGems</a>
-              </div>
-            </div>
-            <div class="col col--one-third">
-              <div class="project">
-                <a href="https://hackerone.com/ibb-perl" target="_blank">
-                <img src="assets/images/projects/perl-normal.png">
-                </a>
-                <a href="https://hackerone.com/ibb-perl">Perl</a>
-              </div>
-            </div>
-            <div class="col col--one-third">
-              <div class="project">
-                <a href="https://hackerone.com/ibb-openssl" target="_blank">
-                <img src="assets/images/projects/openssl-normal.png">
-                </a>
-                <a href="https://hackerone.com/ibb-openssl">OpenSSL</a>
-              </div>
-            </div>
-            <div class="col col--one-third">
-              <div class="project">
-                <a href="https://hackerone.com/ibb-nginx" target="_blank">
-                <img src="assets/images/projects/nginx-normal.png">
-                </a>
-                <a href="https://hackerone.com/ibb-nginx">Nginx</a>
-              </div>
-            </div>
-            <div class="col col--one-third">
-              <div class="project">
-                <a href="https://hackerone.com/ibb-apache" target="_blank">
-                <img src="assets/images/projects/apache-httpd-normal.png">
-                </a>
-                <a href="https://hackerone.com/ibb-apache">Apache httpd</a>
-              </div>
-            </div>
-            <div class="col col--one-third">
-              <div class="project">
-                <a href="https://hackerone.com/phabricator" target="_blank">
-                <img src="assets/images/projects/phabricator-normal.png">
-                </a>
-                <a href="https://hackerone.com/phabricator">Phabricator</a>
-              </div>
-            </div>
-          </div>
-          <a target="_blank" href="https://hackerone.com/directory?query=ibb%3Ayes">View All</a>
-        </article>
-        <div class="separator"></div>
-        <article class="article text-aligned-center" id="bounty-sponsors">
-          <h3>IBB - Bounty Sponsors</h3>
-          <p>The monetary bug bounties are made possible by <a target="_tab" href="https://www.fordfoundation.org/">the sponsors</a> below.</p>
-          <ul class="bounty-sponsors__list">
-            <li class="bounty-sponsor">
-              <a target="_blank" href="https://www.facebook.com/security/posts/10151663358391886">
-              <img src="assets/images/facebook.png" alt="Facebook">
-              </a>
-            </li>
-            <li class="bounty-sponsor">
-              <a target="_blank" href="https://github.com/blog/2403-helping-secure-foss-and-the-internet-our-100-000-donation-to-the-internet-bug-bounty">
-              <img src="assets/images/github.png" alt="GitHub">
-              </a>
-            </li>
-            <li class="bounty-sponsor">
-              <img src="assets/images/microsoft.png" alt="Microsoft">
-            </li>
-            <li class="bounty-sponsor">
-              <a target="_blank" href="https://www.hackerone.com/internet-bug-bounty">
-              <img src="assets/images/hackerone.png" alt="HackerOne">
-              </a>
-            </li>
-            <li class="bounty-sponsor">
-              <a target="_blank" href="https://www.google.com/about/appsecurity/programs-home/">
-              <img src="assets/images/google.png" alt="Google">
-              </a>
-            </li>
-          </ul>
-        </article>
-        <div class="separator"></div>
-        <article class="article article--faq" id="faq">
-          <h3>Frequently Asked Questions</h3>
-          <a href="#" class="toggle-all-questions small">Toggle all questions</a>
-          <dl class="faq-item">
-            <dt class="faq__question">
-              Why run an Internet Bug Bounty program?
-            </dt>
-            <dd class="faq__answer">
-              Our collective safety is only possible when public security
-              research is allowed to flourish. Some of the most critical vulnerabilities
-              in the internet's history have been resolved thanks to efforts of
-              researchers fueled entirely by curiosity and altruism. We owe these
-              individuals an enormous debt and believe it is our duty to do everything
-              in our power to cultivate a safe, rewarding environment for past, present,
-              and future researchers.
-            </dd>
-          </dl>
-          <dl class="faq-item">
-            <dt class="faq__question">
-              Who is running the Internet Bug Bounty?
-            </dt>
-            <dd class="faq__answer">
-              The Internet Bug Bounty program is administered by an independent panel
-              of security experts from the community. The Panel is responsible for defining
-              the rules of the program, allocating bounties to where additional security
-              research is needed most, and mediating any disagreements that might arise.
-            </dd>
-          </dl>
-          <dl class="faq-item">
-            <dt class="faq__question">
-              How is the program funded?
-            </dt>
-            <dd class="faq__answer">
-              The Internet Bug Bounty program is sponsored by individuals and
-              organizations who genuinely care about our collective security. Their
-              contributions directly fund the bounties paid to finders with no portion
-              going to the Panel or administration: 100% goes to finders. Sponsors do not
-              have any special access or rights to vulnerability data. If you'd like to sponsor security
-              research, let us know!
-            </dd>
-          </dl>
-          <dl class="faq-item">
-            <dt class="faq__question">
-              What types of bugs qualify for bounties?
-            </dt>
-            <dd class="faq__answer">
-              First, make certain you follow our general guidelines for <a target="_blank" href="https://www.hackerone.com/disclosure-guidelines">vulnerability disclosure</a>.
-              Next, each Security Team has a unique set of criteria for what bugs are in scope
-              along with any special rules they'd like you to adhere to. Be certain to
-              carefully read each individual team page before beginning any research or
-              testing on their products.
-            </dd>
-          </dl>
-          <dl class="faq-item">
-            <dt class="faq__question">
-              Who decides how much each bounty is?
-            </dt>
-            <dd class="faq__answer">
-              The Panel may provide general guidance on bounties, but the appropriate
-              Security Teams will assess each individual report to determine its bounty
-              eligibility. The Panel is available to meditate any disagreements that may
-              arise.
-            </dd>
-          </dl>
-          <dl class="faq-item">
-            <dt class="faq__question">
-              I'm a contributor to an open source project. Am I eligible?
-            </dt>
-            <dd class="faq__answer">
-              Yes! However, we have two simple caveats: your involvement with the
-              project is a labor of love as an unpaid volunteer, and you did not author or
-              review the blamed commit.
-            </dd>
-          </dl>
-          <dl class="faq-item">
-            <dt class="faq__question">
-              What about software or services where the vendor already has a bounty program?
-            </dt>
-            <dd class="faq__answer">
-              Where the vendor already has a reasonable bounty program in place,
-              we request that you contact the vendor directly.
-            </dd>
-          </dl>
-          <dl class="faq-item">
-            <dt class="faq__question">
-              Can I report the bug to you via a third-party broker?
-            </dt>
-            <dd class="faq__answer">
-              No. It is unacceptable to share the vulnerability with anyone
-              without the explicit consent of the Security Team.
-            </dd>
-          </dl>
-          <dl class="faq-item">
-            <dt class="faq__question">
-              Can I report the bug directly to the Security Team?
-            </dt>
-            <dd class="faq__answer">
-              In most cases, yes. Please review the Security Team's profile
-              for specifics on their accepted routes for submission.
-            </dd>
-          </dl>
-          <dl class="faq-item">
-            <dt class="faq__question">
-              How is IBB different from CII (Core Infrastructure Initiative)?
-            </dt>
-            <dd class="faq__answer">
-              While IBB and CII have very similar goals, they are
-              distinct, yet complementary in nature. CII enables technology
-              companies to collaboratively identify and fund open source
-              projects that are in need of assistance, while allowing the
-              developers to continue their work under the community norms
-              that have made open source so successful. IBB helps reward
-              security research that results in identification of
-              vulnerabilities in open source projects and other critical
-              software that supports the Internet stack.
-            </dd>
-          </dl>
-          <dl class="faq-item">
-            <dt class="faq__question">
-              Are donations to the IBB tax deductible?
-            </dt>
-            <dd class="faq__answer">
-              The Internet Bug Bounty is incorporated as a not-for-profit
-              organization, but is still in the process of applying for federal
-              tax-exempt status under IRS 501(c)(3). As such, donations to the
-              IBB are not tax deductible at this time.
-            </dd>
-          </dl>
-        </article>
-      </div>
-    </div>
-    <footer class="footer clearfix">
-      <nav class="footer__navigation">
-        <ul>
-          <li>
-            <a href="#intro">
-            Back to top
-            </a>
-          </li>
-          <li>
-            <a href="#how-it-works">
-            How it works
-            </a>
-          </li>
-          <li>
-            <a href="#the-panel">
-            The Panel
-            </a>
-          </li>
-          <li>
-            <a href="#software">
-            Software
-            </a>
-          </li>
-          <li>
-            <a href="#bounty-sponsors">
-            IBB
-            </a>
-          </li>
-          <li>
-            <a href="#faq">
-            FAQ
+          <span class="toggle-light" title="Light/Dark Themes">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentcolor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-sun"><circle cx="12" cy="12" r="5" /><line x1="12" y1="1" x2="12" y2="3" /><line x1="12" y1="21" x2="12" y2="23" /><line x1="4.22" y1="4.22" x2="5.64" y2="5.64" /><line x1="18.36" y1="18.36" x2="19.78" y2="19.78" /><line x1="1" y1="12" x2="3" y2="12" /><line x1="21" y1="12" x2="23" y2="12" /><line x1="4.22" y1="19.78" x2="5.64" y2="18.36" /><line x1="18.36" y1="5.64" x2="19.78" y2="4.22" />
+            </svg>
+          </span>
+        </button>
+        <!-- Button Github -->
+        <ul class="navbar-nav social-nav order-3 order-md-5">
+          <li class=nav-item>
+            <a class=nav-link target="_blank" href="https://github.com/phineasphreak/" title="PhineasPhreak Github Account">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentcolor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-github"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37.0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44.0 0020 4.77 5.07 5.07.0 0019.91 1S18.73.65 16 2.48a13.38 13.38.0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07.0 005 4.77 5.44 5.44.0 003.5 8.55c0 5.42 3.3 6.61 6.44 7A3.37 3.37.0 009 18.13V22"></path>
+              </svg>
+              <span class="ms-2 visually-hidden">GitHub</span>
             </a>
           </li>
         </ul>
-      </nav>
-      <div class="footer__copyright">
-        <a href="https://stackexchange.com/sites#">StackExchange</a> &nbsp;|&nbsp; <a href="https://www.draw.io/">Draw</a> &nbsp;|&nbsp; <a href="https://coin360.io/">Coin360</a> &nbsp;|&nbsp; <a href="https://fast.com/">Faster</a> &nbsp;|&nbsp; <a href="http://monip.org/">MonIP</a> &nbsp;|&nbsp; <a href="http://ifconfig.io/">Ifconfig</a> &nbsp;|&nbsp; &copy; PhineasPhreak
+        <!-- Button Twitter (X.com) -->
+        <ul class="navbar-nav social-nav order-3 order-md-5">
+          <li class=nav-item>
+            <a class=nav-link target="_blank" href="https://x.com/xphineasphreak/" title="PhineasPhreak X Account">
+              <svg class="icon icon-tabler icon-tabler-brand-x" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentcolor" fill="none" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none" /><path d="M4 4l11.733 16H20L8.267 4z" /><path d="M4 20l6.768-6.768m2.46-2.46L20 4" />
+              </svg>
+              <span class="ms-2 visually-hidden">Twitter</span>
+            </a>
+          </li>
+        </ul>
+        <!-- Button Discord -->
+        <!--
+        <ul class="navbar-nav social-nav order-3 order-md-5">
+          <li class=nav-item>
+            <a class=nav-link target="_blank" href="https://discord.com">
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-discord" viewBox="0 0 16 16">
+              <path d="M13.545 2.907a13.2 13.2 0 0 0-3.257-1.011.05.05 0 0 0-.052.025c-.141.25-.297.577-.406.833a12.2 12.2 0 0 0-3.658 0 8 8 0 0 0-.412-.833.05.05 0 0 0-.052-.025c-1.125.194-2.22.534-3.257 1.011a.04.04 0 0 0-.021.018C.356 6.024-.213 9.047.066 12.032q.003.022.021.037a13.3 13.3 0 0 0 3.995 2.02.05.05 0 0 0 .056-.019q.463-.63.818-1.329a.05.05 0 0 0-.01-.059l-.018-.011a9 9 0 0 1-1.248-.595.05.05 0 0 1-.02-.066l.015-.019q.127-.095.248-.195a.05.05 0 0 1 .051-.007c2.619 1.196 5.454 1.196 8.041 0a.05.05 0 0 1 .053.007q.121.1.248.195a.05.05 0 0 1-.004.085 8 8 0 0 1-1.249.594.05.05 0 0 0-.03.03.05.05 0 0 0 .003.041c.24.465.515.909.817 1.329a.05.05 0 0 0 .056.019 13.2 13.2 0 0 0 4.001-2.02.05.05 0 0 0 .021-.037c.334-3.451-.559-6.449-2.366-9.106a.03.03 0 0 0-.02-.019m-8.198 7.307c-.789 0-1.438-.724-1.438-1.612s.637-1.613 1.438-1.613c.807 0 1.45.73 1.438 1.613 0 .888-.637 1.612-1.438 1.612m5.316 0c-.788 0-1.438-.724-1.438-1.612s.637-1.613 1.438-1.613c.807 0 1.451.73 1.438 1.613 0 .888-.631 1.612-1.438 1.612" />
+            </svg>
+            <span class="ms-2 visually-hidden">Discord</span>
+            </a>
+          </li>
+        </ul>
+        -->
+        <!-- Menu -->
+        <div class="collapse navbar-collapse order-4 order-md-1">
+          <ul class="navbar-nav main-nav me-auto order-5 order-md-2">
+            <li class="nav-item">
+              <a class="nav-link" href="incls/finance/">Finance</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="incls/cryptocurrencies/">Cryptocurrencies</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="incls/linux/">Linux/Tools</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="incls/ai/">AI</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="incls/about/">About</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </header>
+    <div class="wrap container" role=document>
+      <div class="content">
+        <section class="section container-fluid mt-n3 pb-3">
+          <div class="row justify-content-center">
+            <div class="col-lg-12 text-center">
+              <!-- <h1><img src=images/logo/phineasphreak_2_2_Alpha2.png width=192 height=192 alt="Alternate name logo"></h1> -->
+              <h1 class="mt-0" style="font-family:Kalam;">PhineasPhreak</h1>
+            </div>
+            <!-- Text  Intro -->
+            <div class="col-lg-9 col-xl-8 text-center">
+              <br>
+              <h3 class="mt-0" style="font-family:Kalam;">What is it about?</h3>
+              <p class="lead text-justify">Here you'll find documentation on subjects such as Finance, Cryptocurrencies, Cybersecurity and Linux/Unix.</p>
+              <p class="meta text-center">To find out more about me and my passions and hobbies.</p>
+              <!-- Button -->
+              <a class="btn btn-primary btn-lg px-4 mb-2" href="incls/about/" style="font-family:Kalam;" role="button">See More</a>
+              <!-- <a class="btn btn-primary btn-lg px-4 mb-2" href="https://docs.example.io/" role=button>More about Security</a> -->
+              <!-- <a class="btn btn-primary btn-lg px-4 mb-2" href="https://docs.example.io/" role=button>Linux/Unix</a> -->
+            </div>
+            <div class="col-lg-9 col-xl-8 text-center">
+              <br>
+              <h3 class="mt-0" style="font-family:Kalam;">Reconquer your privacy</h3>
+              <p class="lead text-justify">Arguing that you don't care about the right to privacy because you have nothing to hide is no different from saying you don't care about free speech because you have nothing to say. – <u>Edward Snowden</u>
+              </p>
+              <p class="meta">
+                <a target="_blank" href="https://keybase.io/">Keybase</a> &nbsp;|&nbsp;
+                <a target="_blank" href="https://gnupg.org/">GnuPG</a>
+              </p>
+            </div>
+          </div>
+        </section>
+      </div>
+    </div>
+    <!-- Seperate -->
+    <hr>
+    <!-- Seperate -->
+    <section class="section section-sm">
+      <div class=container>
+        <div class="row justify-content-center text-center">
+          <div class=col-lg-5>
+            <!-- TradingView Widget BEGIN -->
+            <div class="tradingview-widget-container">
+              <div class="tradingview-widget-container__widget"></div>
+              <script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-mini-symbol-overview.js" async>
+                {
+                  "symbol": "FX:EURUSD",
+                  "width": "100%",
+                  "height": "220",
+                  "locale": "en",
+                  "dateRange": "12M",
+                  "colorTheme": "dark",
+                  "isTransparent": true,
+                  "autosize": false,
+                  "largeChartUrl": "",
+                  "chartOnly": false,
+                  "noTimeScale": false
+                }
+              </script>
+            </div>
+            <!-- TradingView Widget END -->
+            <!-- TradingView Widget BEGIN -->
+            <div class="tradingview-widget-container">
+              <div class="tradingview-widget-container__widget"></div>
+              <script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-mini-symbol-overview.js" async>
+                {
+                  "symbol": "FX_IDC:CADUSD",
+                  "width": "100%",
+                  "height": "220",
+                  "locale": "en",
+                  "dateRange": "12M",
+                  "colorTheme": "dark",
+                  "isTransparent": true,
+                  "autosize": false,
+                  "largeChartUrl": ""
+                }
+              </script>
+            </div>
+            <!-- TradingView Widget END -->
+            <!-- <img src=images/undraw_privacy_protection_nlwy.svg alt="Visual illustration from undraw" height=250 width=350/> -->
+            <h2 style="font-family:Kalam;" class=h4>Forex: EUR/USD, CAD/USD</h2>
+            <p>See Forex symbols for <a href="https://www.tradingview.com/symbols/EURUSD/?exchange=FX">EUR/USD</a> and <a href="https://www.tradingview.com/symbols/CADUSD/?exchange=FX_IDC">CAD/USD</a> pairs on the <a href="https://www.tradingview.com/markets/currencies/" target="_blank">Tradingview</a> platform. </p>
+          </div>
+          <div class=col-lg-5>
+            <!-- TradingView Widget BEGIN -->
+            <div class="tradingview-widget-container">
+              <div class="tradingview-widget-container__widget"></div>
+              <div class="tradingview-widget-copyright">
+                <a href="https://www.tradingview.com/symbols/ICEUS-DX1!/" rel="noopener nofollow" target="_blank">
+                  <span class="blue-text">Track the Forex Futures on TradingView</span>
+                </a>
+              </div>
+              <script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-single-quote.js" async>
+                {
+                  "symbol": "CAPITALCOM:DXY",
+                  "width": "100%",
+                  "isTransparent": true,
+                  "colorTheme": "dark",
+                  "locale": "en"
+                }
+              </script>
+            </div>
+            <!-- TradingView Widget END -->
+            <!-- TradingView Widget BEGIN -->
+            <div class="tradingview-widget-container">
+              <div class="tradingview-widget-container__widget"></div>
+              <div class="tradingview-widget-copyright">
+                <a href="https://www.tradingview.com/markets/currencies/" rel="noopener nofollow" target="_blank">
+                  <span class="blue-text">Track all currencies on TradingView</span>
+                </a>
+              </div>
+              <script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-forex-cross-rates.js" async>
+                {
+                  "width": "100%",
+                  "height": "450",
+                  "currencies": ["EUR", "USD", "JPY", "GBP", "CHF", "AUD", "CAD", "NZD", "CNY", "AED", "RUB"],
+                  "isTransparent": false,
+                  "colorTheme": "dark",
+                  "locale": "en",
+                  "backgroundColor": "rgba(66, 66, 66, 1)"
+                }
+              </script>
+            </div>
+            <!-- TradingView Widget END -->
+             <!--<img src=images/undraw_design_inspiration_fmjm.svg alt="Visual illustration from undraw" height=250 width=350/> -->
+             <!--<h2 class=h4>Ethically designed</h2> -->
+             <!--<p>Invidious helps you regain focus through a humane-design — no more shall your day be wasted away!</p> -->
+          </div>
+          <div class=col-lg-5>
+            <!-- TradingView Widget BEGIN -->
+            <div class="tradingview-widget-container">
+              <div class="tradingview-widget-container__widget"></div>
+              <script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-mini-symbol-overview.js" async>
+                {
+                  "symbol": "FX_IDC:USDEUR",
+                  "width": "100%",
+                  "height": "220",
+                  "locale": "en",
+                  "dateRange": "12M",
+                  "colorTheme": "dark",
+                  "isTransparent": true,
+                  "autosize": false,
+                  "largeChartUrl": "",
+                  "chartOnly": false,
+                  "noTimeScale": false
+                }
+              </script>
+            </div>
+            <!-- TradingView Widget END -->
+            <!-- TradingView Widget BEGIN -->
+            <div class="tradingview-widget-container">
+              <div class="tradingview-widget-container__widget"></div>
+              <script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-mini-symbol-overview.js" async>
+                {
+                  "symbol": "FX:USDCAD",
+                  "width": "100%",
+                  "height": "220",
+                  "locale": "en",
+                  "dateRange": "12M",
+                  "colorTheme": "dark",
+                  "isTransparent": true,
+                  "autosize": false,
+                  "largeChartUrl": ""
+                }
+              </script>
+            </div>
+            <!-- TradingView Widget END -->
+            <!-- <img src=images/undraw_subscriptions_re_k7jj.svg alt="Visual illustration from undraw" height=250 width=350/> -->
+            <h2 style="font-family:Kalam;" class=h4>Forex: USD/EUR, USD/CAD</h2>
+            <p>See Forex symbols for <a href="https://www.tradingview.com/symbols/USDEUR/?exchange=FX_IDC">USD/EUR</a> and <a href="https://www.tradingview.com/symbols/USDCAD/?exchange=FX">USD/CAD</a> pairs on the <a href="https://www.tradingview.com/markets/currencies/" target="_blank">Tradingview</a> platform. </p>
+          </div>
+        </div>
+      </div>
+      <!-- Separate -->
+      <br>
+      <!-- Separate -->
+      <div class=container>
+        <div class="row justify-content-center text-center">
+          <!-- <div class=col-lg-5> -->
+          <!-- <img src=images/undraw_Around_the_world_re_n353.svg alt="Visual illustration from undraw" height=250 width=350/> -->
+          <!-- <h2 class=h4>Multilingual</h2> -->
+          <!-- <p>Thanks to our <a href=../external.html?link=https://hosted.weblate.org/engage/invidious/>translators</a>, Invidious is available in many different languages.</p> -->
+          <!-- </div> -->
+          <!-- <div class=col-lg-5> -->
+          <!-- <img src=images/undraw_Placeholders_re_pvr4.svg alt="Visual illustration from undraw" height=250 width=350/> -->
+          <!-- <h2 class=h4>No Ads</h2> -->
+          <!-- <p>Invidious allows you to watch videos without being disturbed by annoying ads. Also 100% supported by <a href=../external.html?link=https://sponsor.ajay.app/>Sponsorblock</a></p> -->
+          <!-- </div> -->
+          <!-- <div class=col-lg-5> -->
+          <!-- <img src=images/undraw_Coding_re_iv62.svg alt="Visual illustration from undraw" height=250 width=350/> -->
+          <!-- <h2 class=h4>Developer API</h2> -->
+          <!-- <p>Invidious has a <a href=../external.html?link=https://docs.invidious.io/api/>fully featured and documented REST API</a> for developers.</p> -->
+          <!-- </div> -->
+          <!-- </div> -->
+          <!-- </div> -->
+          <h2 style="font-family:Kalam;" class=h4>See the S&P500 Heatmap:</h2>
+          <!-- TradingView Widget BEGIN -->
+          <div class="tradingview-widget-container">
+            <div class="tradingview-widget-container__widget"></div>
+            <div class="tradingview-widget-copyright">
+              <a href="https://www.tradingview.com/heatmap/stock/#%7B%22dataSource%22%3A%22SPX500%22%2C%22blockColor%22%3A%22change%22%2C%22blockSize%22%3A%22market_cap_basic%22%2C%22grouping%22%3A%22sector%22%7D" rel="noopener nofollow" target="_blank">
+                <span class="blue-text">Track the heatmap Stock markets on TradingView</span>
+              </a>
+            </div>
+            <script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-stock-heatmap.js" async>
+              {
+                "exchanges": [],
+                "dataSource": "SPX500",
+                "grouping": "sector",
+                "blockSize": "market_cap_basic",
+                "blockColor": "change",
+                "locale": "en",
+                "symbolUrl": "",
+                "colorTheme": "dark",
+                "hasTopBar": true,
+                "isDataSetEnabled": true,
+                "isZoomEnabled": true,
+                "hasSymbolTooltip": true,
+                "isMonoSize": false,
+                "width": "100%",
+                "height": "700"
+              }
+            </script>
+          </div>
+          <!-- TradingView Widget END -->
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <section class="section section-sm container-fluid">
+      <div class="row justify-content-center text-center">
+        <div class=col-lg-9>
+        <!-- Empty Section for now -->
+        </div>
+      </div>
+    </section>
+    <footer class="footer text-muted">
+      <div class=container>
+        <div class=row>
+          <div class="col-lg-8 order-last order-lg-first">
+            <ul class=list-inline>
+              <li class=list-inline-item>Illustrations by <a href="https://undraw.co/">unDraw,</a> and Thanks to <a href="https://tradingview.com/">Tradingview</a>. </li>
+            </ul>
+          </div>
+          <div class="col-lg-8 order-first order-lg-last text-lg-end">
+            <ul class=list-inline>
+              <li class=list-inline-item>
+                <a class="meta" target="_blank" href="https://fast.com/">Fast</a> &nbsp;|&nbsp; <a target="_blank" href="http://monip.org/">MonIP</a> &nbsp;|&nbsp; <a target="_blank" href="https://ifconfig.io/">Ifconfig</a> &nbsp;|&nbsp; <a target="_blank" href="https://github.com/PhineasPhreak/phineasphreak.github.io">Website Source Code
+                <svg class="ms-1 mb-1 icon icon-tabler icon-tabler-external-link" width="20" height="20" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentcolor" fill="none" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"></path><path d="M12 6H6A2 2 0 004 8v10a2 2 0 002 2h10a2 2 0 002-2v-6"></path><path d="M11 13l9-9"></path><path d="M15 4h5v5"></path></svg>
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
       </div>
     </footer>
-    <!-- <script src="assets/js/google-analytics.js"></script> -->
-    <script src="assets/js/jquery-1.11.3.min.js"></script>
-    <script src="assets/js/metrics.js"></script>
-    <script src="assets/js/navigation.js"></script>
-    <script src="assets/js/faq.js"></script>
+    <script src=incls/js/main.js></script>
   </body>
 </html>

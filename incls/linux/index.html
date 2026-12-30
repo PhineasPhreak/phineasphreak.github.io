@@ -1,0 +1,522 @@
+<!doctype html>
+<html lang=en-us>
+  <head>
+    <meta charset=utf-8>
+    <meta http-equiv=x-ua-compatible content="ie=edge">
+    <meta name=viewport content="width=device-width,initial-scale=1,shrink-to-fit=no">
+    <link rel=stylesheet href=../css/main.css>
+    <style>
+      img.lazyload {
+        display: none
+      }
+    </style>
+    <meta name=robots content="index, follow">
+    <meta name=googlebot content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+    <meta name=bingbot content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+    <title>Linux/Tools - PhineasPhreak | PSPK</title>
+    <meta name=description content="All documentations for PhineasPhreak">
+    <link rel=canonical href=index.html>
+    <meta property="og:locale" content>
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="Linux/Tools">
+    <meta property="og:description" content="All documentations for PhineasPhreak">
+    <meta property="og:url" content="/linux/">
+    <meta property="og:site_name" content="PhineasPhreak">
+    <meta name=twitter:card content="summary_large_image">
+    <meta name=twitter:site content>
+    <meta name=twitter:creator content>
+    <meta name=twitter:title content="Linux/Tools">
+    <meta name=twitter:description content="All documentations for PhineasPhreak">
+    <meta name=twitter:card content="summary">
+    <meta name=twitter:image:alt content="Linux/Tools">
+    <meta name=theme-color content="#fff">
+    <!-- Icon  -->
+    <link rel=icon type=image/png sizes=16x16 href=../images/favicon/favicon-300x300.png>
+    <!-- Import font "Kalam" from fonts.google -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Kalam:wght@300;400;700&display=swap" rel="stylesheet">
+  </head>
+  <body class="page single">
+    <div class="header-bar fixed-top"></div>
+    <header class="navbar fixed-top navbar-expand-md navbar-light">
+      <div class=container>
+        <input class="menu-btn order-0" type=checkbox id=menu-btn>
+        <label class="menu-icon d-md-none" for=menu-btn>
+          <span class=navicon></span>
+        </label>
+        <a class="navbar-brand order-1 order-md-0 me-auto" style="font-family:Kalam;" href="../../">PhineasPhreak</a>
+        <!-- Changing theme Dark or Light -->
+        <button id=mode class="btn btn-link order-2 order-md-4" type=button aria-label="Toggle mode">
+          <span class=toggle-dark>
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentcolor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-moon"><path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z"></path>
+            </svg>
+          </span>
+          <span class=toggle-light  title="Light/Dark Themes">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentcolor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-sun"><circle cx="12" cy="12" r="5" /><line x1="12" y1="1" x2="12" y2="3" /><line x1="12" y1="21" x2="12" y2="23" /><line x1="4.22" y1="4.22" x2="5.64" y2="5.64" /><line x1="18.36" y1="18.36" x2="19.78" y2="19.78" /><line x1="1" y1="12" x2="3" y2="12" /><line x1="21" y1="12" x2="23" y2="12" /><line x1="4.22" y1="19.78" x2="5.64" y2="18.36" /><line x1="18.36" y1="5.64" x2="19.78" y2="4.22" />
+            </svg>
+          </span>
+        </button>
+        <!-- Button Github -->
+        <ul class="navbar-nav social-nav order-3 order-md-5">
+          <li class=nav-item>
+            <a class=nav-link target="_blank" href="https://github.com/phineasphreak/" title="PhineasPhreak Github Account">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentcolor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-github"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37.0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44.0 0020 4.77 5.07 5.07.0 0019.91 1S18.73.65 16 2.48a13.38 13.38.0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07.0 005 4.77 5.44 5.44.0 003.5 8.55c0 5.42 3.3 6.61 6.44 7A3.37 3.37.0 009 18.13V22"></path>
+              </svg>
+              <span class="ms-2 visually-hidden">GitHub</span>
+            </a>
+          </li>
+        </ul>
+        <!-- Button Twitter (X.com) -->
+        <ul class="navbar-nav social-nav order-3 order-md-5">
+          <li class=nav-item>
+            <a class=nav-link target="_blank" href="https://x.com/xphineasphreak/" title="PhineasPhreak X Account">
+              <svg class="icon icon-tabler icon-tabler-brand-x" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentcolor" fill="none" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none" /><path d="M4 4l11.733 16H20L8.267 4z" /><path d="M4 20l6.768-6.768m2.46-2.46L20 4" />
+              </svg>
+              <span class="ms-2 visually-hidden">Twitter</span>
+            </a>
+          </li>
+        </ul>
+        <div class="collapse navbar-collapse order-4 order-md-1">
+          <ul class="navbar-nav main-nav me-auto order-5 order-md-2">
+            <li class="nav-item">
+              <a class="nav-link" href="../finance/">Finance</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="../cryptocurrencies/">Cryptocurrencies</a>
+            </li>
+            <li class="nav-item active">
+              <a class="nav-link" href="../linux/">Linux/Tools</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="../ai/">AI</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="../about/">About</a>
+            </li>
+          </ul>
+        </div>
+    </header>
+    <!-- <\!-- Example for showing picture -\-> -->
+    <!-- <section class="section section-sm"> -->
+    <!-- <div class=container> -->
+    <!-- <div class="row justify-content-center text-center"> -->
+    <!-- <div class=col-lg-5> -->
+    <!-- <h2 class=h4>Player</h2> -->
+    <!-- <a href="../images/01_player.png"> -->
+    <!-- <img src=../images/01_player.png alt="Player" width=350/> -->
+    <!-- </a> -->
+    <!-- </div> -->
+    <!-- <div class=col-lg-5> -->
+    <!-- <h2 class=h4>Preferences</h2> -->
+    <!-- <a href="../images/02_preferences.png"> -->
+    <!-- <img src=../images/02_preferences.png alt="Preferences" width=350/> -->
+    <!-- </a> -->
+    <!-- </div> -->
+    <!-- <div class=col-lg-5> -->
+    <!-- <h2 class=h4>Subscriptions</h2> -->
+    <!-- <a href="../images/03_subscriptions.png"> -->
+    <!-- <img src=../images/03_subscriptions.png alt="Subscriptions" width=350/> -->
+    <!-- </a> -->
+    <!-- </div> -->
+    <!-- </div> -->
+    <!-- </div> -->
+    <!-- <br><br> -->
+    <div class="wrap container" role="document">
+      <div class="content">
+        <div class="row justify-content-center">
+          <div class="col-md-12 col-lg-10 col-xl-8">
+            <article>
+              <h1>Linux Distributions Guide</h1>
+              <p>
+                Comprehensive guide to popular Linux distributions with official resources, download links, and community information.
+              </p>
+              <hr>
+
+              <!-- Fedora -->
+              <div class="row">
+                <div class="col-md-6 mb-4">
+                  <li><h3>Fedora Workstation</h3></li>
+                  <p><strong><u>About:</u></strong> Fedora is a free, open-source Linux distribution released every six months by the Fedora Project and sponsored by Red Hat. It serves as a cutting-edge testing ground for technologies that eventually make their way into RHEL (Red Hat Enterprise Linux).</p>
+
+                  <h4>Key Features:</h4>
+                  <ul>
+                    <li><strong>Desktop Environment:</strong> GNOME, KDE (latest stable version)</li>
+                    <li><strong>Kernel:</strong> Latest stable mainline kernel</li>
+                    <li><strong>Software Management:</strong> DNF package manager with RPM packages</li>
+                    <li><strong>Programming Languages:</strong> Python 3.12, Rust, Go, and more via Software Collections (SCL)</li>
+                    <li><strong>Security:</strong> SELinux integration by default</li>
+                  </ul>
+
+                  <table class="table table-sm table-bordered">
+                    <tr>
+                      <th>Metric</th>
+                      <th>Details</th>
+                    </tr>
+                    <tr>
+                      <td><strong>Release Cycle</strong></td>
+                      <td>Every 6 months (April and October)</td>
+                    </tr>
+                    <tr>
+                      <td><strong>Lifetime</strong></td>
+                      <td>13 months for Workstation editions</td>
+                    </tr>
+                    <tr>
+                      <td><strong>Supported Repositories</strong></td>
+                      <td>Free and open-source software (FOSS) by default</td>
+                    </tr>
+                    <tr>
+                      <td><strong>License</strong></td>
+                      <td>GPLv2+ for most content, MIT/GPL for RPMs</td>
+                    </tr>
+                  </table>
+
+                  <h4>Download Options:</h4>
+                  <ul class="list-group">
+                    <li class="list-group-item"><strong>Official Website:</strong> <a target="_blank" href="https://getfedora.org">getfedora.org</a></li>
+                    <li class="list-group-item"><strong>Download Page:</strong> <a target="_blank" href="https://getfedora.org/en/download">getfedora.org/en/download</a></li>
+                    <li class="list-group-item"><strong>Bodhi Desktop (GNOME-based):</strong> Recommended for desktop users seeking latest features</li>
+                    <li class="list-group-item"><strong>Server Edition:</strong> Minimalist installation, perfect for servers</li>
+                  </ul>
+
+                  <h4>Community Resources:</h4>
+                  <ul>
+                    <li><strong>Fedora Forums:</strong> <a target="_blank" href="https://forum.fedoraproject.org">forum.fedoraproject.org</a></li>
+                    <li><strong>Mailing Lists:</strong> Subscribe via the official forums or FAS (Fedora Account System)</li>
+                    <li><strong>Koji Build System:</strong> <a target="_blank" href="https://koji.fedoraproject.org">koji.fedoraproject.org</a> - View package builds</li>
+                    <li><strong>Fedora Magazine:</strong> <a target="_blank" href="https://magazine.fedoraproject.org">magazine.fedoraproject.org</a></li>
+                  </ul>
+
+                  <p class="text-muted"><em>Best for: Developers, enthusiasts wanting latest software, enterprise testing ground</em></p>
+                </div>
+              </div>
+
+              <!-- Ubuntu -->
+              <div class="row">
+                <div class="col-md-6 mb-4">
+                  <li><h3>Ubuntu</h3></li>
+                  <p><strong><u>About:</u></strong> Ubuntu is one of the most popular Linux distributions worldwide, developed by Canonical Ltd. It's known for its user-friendly interface, extensive software repository, and excellent hardware support.</p>
+
+                  <h4>Key Features:</h4>
+                  <ul>
+                    <li><strong>Desktop Environment:</strong> GNOME (LTS versions), KDE Plasma, XFCE via flavors</li>
+                    <li><strong>Kernel:</strong> LTS releases every 2 years with extended support</li>
+                    <li><strong>Software Management:</strong> APT package manager (.deb packages)</li>
+                    <li><strong>User-Friendly:</strong> Pre-installed Chrome, LibreOffice, Steam, and common applications</li>
+                    <li><strong>Hardware Support:</strong> Excellent out-of-the-box support for most hardware</li>
+                  </ul>
+
+                  <table class="table table-sm table-bordered">
+                    <tr>
+                      <th>Metric</th>
+                      <th>Details</th>
+                    </tr>
+                    <tr>
+                      <td><strong>Release Cycle (LTS)</strong></td>
+                      <td>Every 2 years (April) - Long Term Support for 5 years</td>
+                    </tr>
+                    <tr>
+                      <td><strong>Interim Releases</strong></td>
+                      <td>Every 6 months with shorter support cycles</td>
+                    </tr>
+                    <tr>
+                      <td><strong>Default DE</strong></td>
+                      <td>GNOME (desktop), Unity, or Xorg depending on flavor</td>
+                    </tr>
+                    <tr>
+                      <td><strong>License</strong></td>
+                      <td>GPLv3 for Ubuntu itself, various licenses for packages</td>
+                    </tr>
+                  </table>
+
+                  <h4>Download Options:</h4>
+                  <ul class="list-group">
+                    <li class="list-group-item"><strong>Official Website:</strong> <a target="_blank" href="https://ubuntu.com">ubuntu.com</a></li>
+                    <li class="list-group-item"><strong>Download Page:</strong> <a target="_blank" href="https://ubuntu.com/download/desktop">ubuntu.com/download/desktop</a></li>
+                    <li class="list-group-item"><strong>Flavors Available:</strong> Kubuntu (KDE), Xubuntu (XFCE), Lubuntu (LXQt), Ubuntu MATE</li>
+                    <li class="list-group-item"><strong>Server Edition:</strong> <a target="_blank" href="https://ubuntu.com/download/server">ubuntu.com/download/server</a></li>
+                  </ul>
+
+                  <h4>Community Resources:</h4>
+                  <ul>
+                    <li><strong>Ubuntu Forums:</strong> <a target="_blank" href="https://ubuntuforums.org">ubuntuforums.org</a></li>
+                    <li><strong>Ask Ubuntu (Q&A):</strong> <a target="_blank" href="https://askubuntu.com">askubuntu.com</a></li>
+                    <li><strong>Ubuntu Community Portal:</strong> <a target="_blank" href="https://community.ubuntu.com">community.ubuntu.com</a></li>
+                    <li><strong>Ubuntu MATE Forum:</strong> <a target="_blank" href="https://forum.ubuntumate.org">forum.ubuntumate.org</a></li>
+                  </ul>
+
+                  <p class="text-muted"><em>Best for: Beginners, everyday users, enterprise desktop deployments</em></p>
+                </div>
+              </div>
+
+              <!-- Debian -->
+              <div class="row">
+                <div class="col-md-6 mb-4">
+                  <li><h3>Debian</h3></li>
+                  <p><strong><u>About:</u></strong> Debian is one of the oldest and most stable Linux distributions, developed entirely by a global volunteer community. It's known for its rigorous quality control and adherence to free software principles.</p>
+
+                  <h4>Key Features:</h4>
+                  <ul>
+                    <li><strong>Desktop Environment:</strong> GNOME, KDE Plasma, XFCE, LXQt, MATE (via variants)</li>
+                    <li><strong>Kernel:</strong> Mainline kernel with Debian-specific patches</li>
+                    <li><strong>Software Management:</strong> APT package manager (.deb packages)</li>
+                    <li><strong>Package Quality:</strong> Most packages are compiled from source with quality assurance</li>
+                    <li><strong>Philosophy:</strong> Strict adherence to Debian Free Software Guidelines (DFSGL)</li>
+                  </ul>
+
+                  <table class="table table-sm table-bordered">
+                    <tr>
+                      <th>Metric</th>
+                      <th>Details</th>
+                    </tr>
+                    <tr>
+                      <td><strong>Release Cycle</strong></td>
+                      <td>Approximately every 2 years (even years for stable)</td>
+                    </tr>
+                    <tr>
+                      <td><strong>Support Lifetime</strong></td>
+                      <td>Stable: ~3 years, Testing: rolling to stable releases</td>
+                    </tr>
+                    <tr>
+                      <td><strong>Package Repository Size</strong></td>
+                      <td>Over 60,000 packages (one of the largest)</td>
+                    </tr>
+                    <tr>
+                      <td><strong>License</strong></td>
+                      <td>Debian uses many licenses, most are GPL-compatible</td>
+                    </tr>
+                  </table>
+
+                  <h4>Download Options:</h4>
+                  <ul class="list-group">
+                    <li class="list-group-item"><strong>Official Website:</strong> <a target="_blank" href="https://www.debian.org">www.debian.org</a></li>
+                    <li class="list-group-item"><strong>Download Page:</strong> <a target="_blank" href="https://cdimage.debian.org/">cdimage.debian.org/</a></li>
+                    <li class="list-group-item"><strong>Distribution Variants:</strong>
+                      <ul>
+                        <li><strong>Debian Stable:</strong> Production-ready, tested packages (e.g., bookworm)</li>
+                        <li><strong>Debian Testing:</strong> Rolling releases before becoming stable</li>
+                        <li><strong>Debian Unstable (Sid):</strong> Cutting-edge rolling release</li>
+                      </ul>
+                    </li>
+                  </ul>
+
+                  <h4>Community Resources:</h4>
+                  <ul>
+                    <li><strong>Debian Wiki:</strong> <a target="_blank" href="https://www.debian.org/intro/">www.debian.org/intro/</a></li>
+                    <li><strong>Debian Bug Tracking System ( BTS):</strong> <a target="_blank" href="https://bugs.debian.org/">bugs.debian.org/</a></li>
+                    <li><strong>Debian Community Meeting:</strong> <a target="_blank" href="https://www.debian.org/contact/">www.debian.org/contact/</a></li>
+                    <li><strong>Debian Mailing Lists Archive:</strong> <a target="_blank" href="https://lists.debian.org/archives">lists.debian.org/archives</a></li>
+                  </ul>
+
+                  <p class="text-muted"><em>Best for: Stability-focused users, servers, developers wanting stable base system</em></p>
+                </div>
+              </div>
+
+              <!-- Arch Linux -->
+              <div class="row">
+                <div class="col-md-6 mb-4">
+                  <li><h3>Arch Linux</h3></li>
+                  <p><strong><u>About:</u></strong> Arch is an independent Linux distribution designed with simplicity, user control, and KISS (Keep It Simple, Stupid) principles. It's known for its rolling release model and comprehensive documentation.</p>
+
+                  <h4>Key Features:</h4>
+                  <ul>
+                    <li><strong>Desktop Environment:</strong> Choose any DE during installation or via configuration</li>
+                    <li><strong>Package Management:</strong> Pacman (.pkg.tar.zst packages)</li>
+                    <li><strong>Repository:</strong> Official + AUR (Arch User Repository) with 100,000+ packages</li>
+                    <li><strong>Installation:</strong> Manual installation provides deep system understanding</li>
+                    <li><strong>Configuration:</strong> Minimalist base, configured via editing configuration files</li>
+                  </ul>
+
+                  <table class="table table-sm table-bordered">
+                    <tr>
+                      <th>Metric</th>
+                      <th>Details</th>
+                    </tr>
+                    <tr>
+                      <td><strong>Release Model</strong></td>
+                      <td>Rolling release (continuous updates)</td>
+                    </tr>
+                    <tr>
+                      <td><strong>Package Manager</strong></td>
+                      <td>Pacman - one of the fastest and most efficient</td>
+                    </tr>
+                    <tr>
+                      <td><strong>AUR Access</strong></td>
+                      <td>100,000+ community-maintained packages in AUR</td>
+                    </tr>
+                    <tr>
+                      <td><strong>Systemd</strong></td>
+                      <td>Bundled with Arch since early versions</td>
+                    </tr>
+                  </table>
+
+                  <h4>Download Options:</h4>
+                  <ul class="list-group">
+                    <li class="list-group-item"><strong>Official Website:</strong> <a target="_blank" href="https://archlinux.org">archlinux.org</a></li>
+                    <li class="list-group-item"><strong>Download Page:</strong> <a target="_blank" href="https://archlinux.org/download/">archlinux.org/download/</a></li>
+                    <li class="list-group-item"><strong>ISO Images:</strong> Multiple ISO variants (base, desktop environments)</li>
+                    <li class="list-group-item"><strong>Arch Linux Wiki:</strong> <a target="_blank" href="https://wiki.archlinux.org/">wiki.archlinux.org/</a> - Essential resource</li>
+                  </ul>
+
+                  <h4>Community Resources:</h4>
+                  <ul>
+                    <li><strong>Official Arch Wiki:</strong> <a target="_blank" href="https://wiki.archlinux.org/">Best Arch resource</a></li>
+                    <li><strong>AUR Web Interface:</strong> <a target="_blank" href="https://aur.archlinux.org/">aur.archlinux.org/</a></li>
+                    <li><strong>Arch Forums:</strong> <a target="_blank" href="https://bbs.archlinux.org/">bbs.archlinux.org/</a></li>
+                    <li><strong>Mailing Lists:</strong> Subscribe via the official mailing list web UI</li>
+                  </ul>
+
+                  <p class="text-muted"><em>Best for: Advanced users, enthusiasts, those wanting latest software and customization</em></p>
+                </div>
+              </div>
+
+              <!-- Kali Linux -->
+              <div class="row">
+                <div class="col-md-6 mb-4">
+                  <li><h3>Kali Linux</h3></li>
+                  <p><strong><u>About:</u></strong> Kali is a Debian-based Linux distribution designed for digital forensics and penetration testing. It comes pre-installed with hundreds of security and network tools.</p>
+
+                  <h4>Key Features:</h4>
+                  <ul>
+                    <li><strong>Purpose:</strong> Penetration testing, security auditing, digital forensics</li>
+                    <li><strong>Desktop Environment:</strong> GNOME or Xfce (choice during install)</li>
+                    <li><strong>Package Management:</strong> APT (same as Debian/Ubuntu)</li>
+                    <li><strong>Pre-installed Tools:</strong> 600+ security tools including Metasploit, Nmap, Wireshark</li>
+                    <li><strong>Virtualization Ready:</strong> Ideal for running in VMs for practice and testing</li>
+                  </ul>
+
+                  <table class="table table-sm table-bordered">
+                    <tr>
+                      <th>Metric</th>
+                      <th>Details</th>
+                    </tr>
+                    <tr>
+                      <td><strong>Base Distribution</strong></td>
+                      <td>Debian (based on stable Debian releases)</td>
+                    </tr>
+                    <tr>
+                      <td><strong>Release Cycle</strong></td>
+                      <td>Major releases every 6-12 months with point releases</td>
+                    </tr>
+                    <tr>
+                      <td><strong>License</strong></td>
+                      <td>Debian license, most tools are GPL-compatible</td>
+                    </tr>
+                    <tr>
+                      <td><strong>Virtualization</strong></td>
+                      <td>Pre-configured for running in VMware/VirtualBox/WSL2</td>
+                    </tr>
+                  </table>
+
+                  <h4>Download Options:</h4>
+                  <ul class="list-group">
+                    <li class="list-group-item"><strong>Official Website:</strong> <a target="_blank" href="https://www.kali.org">www.kali.org</a></li>
+                    <li class="list-group-item"><strong>Download Page:</strong> <a target="_blank" href="https://www.kali.org/get-kali/">www.kali.org/get-kali/</a></li>
+                    <li class="list-group-item"><strong>ISO Images:</strong> Multiple ISOs with different desktop environments</li>
+                    <li class="list-group-item"><strong>KVM (Kernel Virtualization Module):</strong> Pre-compiled KVM images for easy VM use</li>
+                  </ul>
+
+                  <h4>Community Resources:</h4>
+                  <ul>
+                    <li><strong>Kali Forum:</strong> <a target="_blank" href="https://forums.kali.org/">forums.kali.org/</a></li>
+                    <li><strong>Kali News:</strong> <a target="_blank" href="https://www.kali.org/blog/">www.kali.org/blog/</a></li>
+                    <li><strong>Mailing List:</strong> Subscribe at forums.kali.org</li>
+                    <li><strong>Tutorials &amp; Documentation:</strong> <a target="_blank" href="https://www.kali.org/docs/">www.kali.org/docs/</a></li>
+                  </ul>
+
+                  <p class="text-muted"><em>Best for: Security professionals, pentesters, students learning cybersecurity</em></p>
+                </div>
+              </div>
+
+              <!-- FreeBSD -->
+              <div class="row">
+                <div class="col-md-6 mb-4">
+                  <li><h3>FreeBSD</h3></li>
+                  <p><strong><u>About:</u></strong> FreeBSD is a free and open-source Unix-like operating system built for general-purpose use. It's known for its performance, networking capabilities, and robust filesystem.</p>
+
+                  <h4>Key Features:</h4>
+                  <ul>
+                    <li><strong>Architecture:</strong> Unix-like with Berkeley Software Distribution (BSD) heritage</li>
+                    <li><strong>Desktop Environment:</strong> Desktop Edition includes desktop applications</li>
+                    <li><strong>Package Management:</strong> Ports tree + pkg package manager</li>
+                    <li><strong>Networking:</strong> Advanced networking features, BPF packet filtering</li>
+                    <li><strong>ZFS Integration:</strong> Native ZFS filesystem support</li>
+                  </ul>
+
+                  <table class="table table-sm table-bordered">
+                    <tr>
+                      <th>Metric</th>
+                      <th>Details</th>
+                    </tr>
+                    <tr>
+                      <td><strong>Release Cycle</strong></td>
+                      <td>Stable releases annually, CURRENT (testing) rolling</td>
+                    </tr>
+                    <tr>
+                      <td><strong>Support Lifetime</strong></td>
+                      <td>3 years for stable releases via security updates</td>
+                    </tr>
+                    <tr>
+                      <td><strong>ZFS Support</strong></td>
+                      <td>Native ZFS integration starting from FreeBSD 12+</td>
+                    </tr>
+                    <tr>
+                      <td><strong>Licensing</strong></td>
+                      <td>BSD License (very permissive, compatible with most open source projects)</td>
+                    </tr>
+                  </table>
+
+                  <h4>Download Options:</h4>
+                  <ul class="list-group">
+                    <li class="list-group-item"><strong>Official Website:</strong> <a target="_blank" href="https://www.freebsd.org">www.freebsd.org</a></li>
+                    <li class="list-group-item"><strong>Download Page:</strong> <a target="_blank" href="https://download.freebsd.org/releases/">download.freebsd.org/releases/</a></li>
+                    <li class="list-group-item"><strong>Release Types:</strong>
+                      <ul>
+                        <li><strong>STABLE:</strong> Production-ready releases with 3 years support</li>
+                        <li><strong>CURRENT:</strong> Latest development version (not recommended for production)</li>
+                        <li><strong>GNU/Linux Emulation:</strong> Run Linux binaries on FreeBSD</li>
+                      </ul>
+                    </li>
+                  </ul>
+
+                  <h4>Community Resources:</h4>
+                  <ul>
+                    <li><strong>FreeBSD Forums:</strong> <a target="_blank" href="https://lists.freebsd.org/mailman/listinfo/freebsd-questions">Freebsd Questions</a></li>
+                    <li><strong>Mailing Lists Archive:</strong> Multiple specialized lists for different topics</li>
+                    <li><strong>FreeBSD Handbook:</strong> <a target="_blank" href="https://www.freebsd.org/doc/en_US.ISASCI8/latest/handbook/">FreeBSD Handbook</a></li>
+                    <li><strong>Ports Collection:</strong> <a target="_blank" href="https://www.freshports.org/">www.freshports.org/</a></li>
+                  </ul>
+
+                  <p class="text-muted"><em>Best for: Servers, networking appliances, high-performance applications, ZFS enthusiasts</em></p>
+                </div>
+              </div>
+
+            </article>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- FOOTER -->
+    <footer class="footer text-muted">
+      <div class=container>
+        <div class=row>
+          <div class="col-lg-8 order-last order-lg-first">
+            <ul class=list-inline>
+              <li class=list-inline-item>Illustrations by <a href="https://undraw.co/">unDraw,</a> and Thanks to <a href="https://tradingview.com/">Tradingview</a>. </li>
+            </ul>
+          </div>
+          <div class="col-lg-8 order-first order-lg-last text-lg-end">
+            <ul class=list-inline>
+              <li class=list-inline-item>
+                <a class="meta" target="_blank" href="https://fast.com/">Fast</a> &nbsp;|&nbsp; <a target="_blank" href="http://monip.org/">MonIP</a> &nbsp;|&nbsp; <a target="_blank" href="https://ifconfig.io/">Ifconfig</a> &nbsp;|&nbsp; <a target="_blank" href="https://github.com/PhineasPhreak/phineasphreak.github.io">Website Source Code
+                  <svg class="ms-1 mb-1 icon icon-tabler icon-tabler-external-link" width="20" height="20" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentcolor" fill="none" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"></path><path d="M12 6H6A2 2 0 004 8v10a2 2 0 002 2h10a2 2 0 002-2v-6"></path><path d="M11 13l9-9"></path><path d="M15 4h5v5"></path></svg>
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <script src=../js/main.js></script>
+  </body>
+</html>
